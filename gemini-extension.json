@@ -1,0 +1,20 @@
+{
+  "name": "overturo",
+  "version": "1.0.0",
+  "description": "Check whether you can contact these people, get an approval with a record, pull the evidence a reviewer asks for, answer a data rights request, see what an agent may do — with your own sign-in.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "overturo": {
+      "httpUrl": "https://overturo.com/mcp/v1/agent",
+      "oauth": {
+        "enabled": true,
+        "clientId": "overturo-gemini-cli",
+        "authorizationUrl": "https://auth.overturo.com/oauth2/auth",
+        "tokenUrl": "https://auth.overturo.com/oauth2/token",
+        "scopes": ["openid", "email", "offline_access", "mcp:consent:read", "mcp:consent:manage", "mcp:decisions:read", "mcp:decisions:manage", "mcp:agents:read", "mcp:agents:manage", "mcp:evidence:read", "mcp:evidence:manage", "mcp:applications:read", "mcp:applications:manage", "mcp:personal:read", "mcp:personal:manage", "mcp:requests:read", "mcp:requests:manage"],
+        "redirectUri": "http://127.0.0.1:7777/oauth/callback",
+        "authorizationResponseIssParameterSupported": false
+      }
+    }
+  }
+}
