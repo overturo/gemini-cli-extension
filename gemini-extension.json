@@ -1,6 +1,6 @@
 {
   "name": "overturo",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Check whether you can contact these people, get an approval with a record, pull the evidence a reviewer asks for, answer a data rights request, see what an agent may do — with your own sign-in.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
