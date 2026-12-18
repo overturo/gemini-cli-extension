@@ -4,11 +4,11 @@ Overturo is the trust conductor: it records the decisions between people, organi
 
 ## Your host
 
-An Overturo account lives on one host, and the connector is that host's gateway. This extension points at the United States host. If your account lives elsewhere, add a server named `overturo` to your own Gemini CLI settings with your host's gateway URL and sign-in endpoints; a server of the same name in your settings takes precedence over the extension's.
+An Overturo account is on one host, and the connector is that host's gateway. This extension points at overturo.com. If you sign in to another host, add a server named `overturo` to your own Gemini CLI settings with your host's gateway URL and sign-in endpoints; a server of the same name in your settings takes precedence over the extension's.
 
-- United States: `https://overturo.com/mcp/v1/agent` (sign-in at `https://auth.overturo.com`)
-- United Kingdom: `https://overturo.co.uk/mcp/v1/agent` (sign-in at `https://auth.overturo.co.uk`)
-- European Union: `https://overturo.eu/mcp/v1/agent` (sign-in at `https://auth.overturo.eu`)
-- Switzerland: `https://overturo.ch/mcp/v1/agent` (sign-in at `https://auth.overturo.ch`)
+- overturo.com: `https://overturo.com/mcp/v1/agent` (sign-in at `https://auth.overturo.com`)
+- overturo.co.uk: `https://overturo.co.uk/mcp/v1/agent` (sign-in at `https://auth.overturo.co.uk`)
+- overturo.eu: `https://overturo.eu/mcp/v1/agent` (sign-in at `https://auth.overturo.eu`)
+- overturo.ch: `https://overturo.ch/mcp/v1/agent` (sign-in at `https://auth.overturo.ch`)
 
 Documentation: https://overturo.com/developers/mcp
