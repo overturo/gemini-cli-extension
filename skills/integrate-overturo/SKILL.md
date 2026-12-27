@@ -15,8 +15,9 @@ The person is building or maintaining an integration with Overturo, or is about 
 
 1. `describe_connector` says what the connector does, where sign-in starts, the hosts by country and the public documentation — before sign-in.
 2. `list_applications` names the applications the person administers; `list_flows` their flows; `get_flow` one flow; `get_flow_disclosures` what the decision screen presents, in the language asked for.
-3. For a public application, `list_public_flows` and `get_public_flow_disclosures` do the same by the application's publishable key, before sign-in.
-4. Point the person at the public documentation (https://overturo.com/developers/mcp) and the published reference the connector names; the client libraries and the record-verification library are linked from there.
+3. `get_flow_link` says how a flow is reached: its link, the key a page uses, each way of opening the flow from the organisation's own page and what must be registered first. Give it an origin to learn whether a page there may open the flow.
+4. For a public application, `list_public_flows` and `get_public_flow_disclosures` do the same by the application's publishable key, before sign-in.
+5. Point the person at the public documentation (https://overturo.com/developers/mcp) and the published reference the connector names; the client libraries and the record-verification library are linked from there.
 
 ## What to show the person
 
