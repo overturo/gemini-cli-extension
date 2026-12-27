@@ -8,6 +8,7 @@ Overturo is the trust conductor: it records the decisions between people, organi
 - **Review an agent's authority** — what an agent may do, its bounds, and where it was refused.
 - **Prepare compliance evidence** — your data's legal home, the evidence package, the audit anchor, the processing record.
 - **Integrate Overturo** — the applications you administer, their flows and what each flow discloses.
+- **See where an account stands** — what is set up in your account, what is still missing for what you want to do, where each thing is done and who does it.
 - **Answer a data rights request** — the requests your organisation received, the records behind each one by name, and the answer, which waits for your decision.
 - **Check a privacy policy against the live flows** — each difference stated as a fact, citing the flow and the version it comes from.
 - **Fill an impact assessment from a flow** — what the flow collects, on what basis, for how long and under whose rules, each fact cited.
@@ -33,7 +34,7 @@ agy plugin install https://github.com/overturo/plugins
 
 ## What this plugin does
 
-It contains nine skills and one reference to a remote server, the Overturo connector. It runs nothing on your machine, fetches nothing, and sends nothing anywhere but the gateway of one host. In Claude, the plugin `overturo` points at overturo.com; `overturo-uk`, `overturo-eu` and `overturo-ch`, folders of https://github.com/overturo/plugins with the same skills, point at overturo.co.uk, overturo.eu and overturo.ch. The Gemini CLI extension and the Antigravity plugin, built from the same files, point at overturo.com, and GEMINI.md says how to point the extension at yours.
+It contains ten skills and one reference to a remote server, the Overturo connector. It runs nothing on your machine, fetches nothing, and sends nothing anywhere but the gateway of one host. In Claude, the plugin `overturo` points at overturo.com; `overturo-uk`, `overturo-eu` and `overturo-ch`, folders of https://github.com/overturo/plugins with the same skills, point at overturo.co.uk, overturo.eu and overturo.ch. The Gemini CLI extension and the Antigravity plugin, built from the same files, point at overturo.com, and GEMINI.md says how to point the extension at yours.
 
 ## Sign-in and permissions
 
@@ -54,6 +55,6 @@ Apache-2.0 — see [LICENSE](./LICENSE).
 ---
 
 > **Release snapshot.** This repository is published from Overturo's main
-> development repository at version 1.2.4. Issues and pull requests
+> development repository at version 1.3.0. Issues and pull requests
 > are welcome here; accepted changes are ported upstream and appear in the
 > next snapshot. Security reports: see [SECURITY.md](./SECURITY.md).
