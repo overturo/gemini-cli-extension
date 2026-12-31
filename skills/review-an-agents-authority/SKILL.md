@@ -15,7 +15,7 @@ The person asks what an agent may do, whether an agent did something it should n
 
 1. List the person's grants with `list_grants` (for one application, pass it). Each grant names the agent, its bounds and its state.
 2. Read one grant with `get_grant`; read where it was refused with `list_grant_denials` (the person who gave the grant sees its history).
-3. When the person decides, `pause_grant` and `resume_grant` suspend and restore a grant; `revoke_grant` ends it and asks the person to confirm on the Trust Surface before anything changes.
+3. When the person decides, `pause_grant` suspends a grant. `resume_grant` restores it and `revoke_grant` ends it: each asks the person to confirm on the Trust Surface before anything changes.
 
 ## What to show the person
 
