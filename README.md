@@ -1,6 +1,6 @@
 # Overturo plugin
 
-Overturo is the trust conductor: it records the decisions between people, organisations and their data, and gives each one a signed record. This plugin connects your assistant to your Overturo account through your own secure sign-in, and teaches it nine tasks:
+Overturo is the trust conductor: it records the decisions between people, organisations and their data, and gives each one a signed record. This plugin connects your assistant to your Overturo account through your own secure sign-in, and teaches it twelve tasks:
 
 - **Check consent before outreach** — "can I email these people?", answered per recipient with the record behind each answer.
 - **Request an approval before an irreversible action** — the approval, the wait for the decision, and the record it leaves.
@@ -10,6 +10,7 @@ Overturo is the trust conductor: it records the decisions between people, organi
 - **Integrate Overturo** — the applications you administer, their flows and what each flow discloses.
 - **See where an account stands** — what is set up in your account, what is still missing for what you want to do, where each thing is done and who does it.
 - **See how a flow is doing** — how many agreed, declined or withdrew on a consent flow over a period, why, and the consent records behind a number.
+- **Prepare a consent form** — a consent form filled from one of Overturo's form templates with the facts you give, in the languages you name. Nothing is published: you read it and publish it in the workspace.
 - **Answer a data rights request** — the requests your organisation received, the records behind each one by name, and the answer, which waits for your decision.
 - **Check a privacy policy against the live flows** — each difference stated as a fact, citing the flow and the version it comes from.
 - **Fill an impact assessment from a flow** — what the flow collects, on what basis, for how long and under whose rules, each fact cited.
@@ -35,7 +36,7 @@ agy plugin install https://github.com/overturo/plugins
 
 ## What this plugin does
 
-It contains eleven skills and one reference to a remote server, the Overturo connector. It runs nothing on your machine, fetches nothing, and sends nothing anywhere but the gateway of one host. In Claude, the plugin `overturo` points at overturo.com; `overturo-uk`, `overturo-eu` and `overturo-ch`, folders of https://github.com/overturo/plugins with the same skills, point at overturo.co.uk, overturo.eu and overturo.ch. The Gemini CLI extension and the Antigravity plugin, built from the same files, point at overturo.com, and GEMINI.md says how to point the extension at yours.
+It contains twelve skills and one reference to a remote server, the Overturo connector. It runs nothing on your machine, fetches nothing, and sends nothing anywhere but the gateway of one host. In Claude, the plugin `overturo` points at overturo.com; `overturo-uk`, `overturo-eu` and `overturo-ch`, folders of https://github.com/overturo/plugins with the same skills, point at overturo.co.uk, overturo.eu and overturo.ch. The Gemini CLI extension and the Antigravity plugin, built from the same files, point at overturo.com, and GEMINI.md says how to point the extension at yours.
 
 ## Sign-in and permissions
 
@@ -56,6 +57,6 @@ Apache-2.0 — see [LICENSE](./LICENSE).
 ---
 
 > **Release snapshot.** This repository is published from Overturo's main
-> development repository at version 1.4.0. Issues and pull requests
+> development repository at version 1.5.0. Issues and pull requests
 > are welcome here; accepted changes are ported upstream and appear in the
 > next snapshot. Security reports: see [SECURITY.md](./SECURITY.md).

@@ -26,5 +26,5 @@ The flow's purposes and fields in the words the decision screen uses, the applic
 ## Never
 
 - Never invent an endpoint, a field or a scope: read it from a flow, a disclosure or the documentation.
-- Never change a flow or a policy from here; the workspace does that, with its own confirmations.
+- Never change a flow that exists or a policy from here; the workspace does that, with its own confirmations. A consent form may be prepared here from a form template with `fill_form_template`: it is not published, and a person reads it and publishes it in the workspace.
 - Never paste a token or a credential anywhere.
