@@ -20,6 +20,7 @@ The person asks for a consent form to be prepared from a template, for a value i
 5. `fill_form_template` makes the setup, with each value in each language the form keeps.
 6. `get_preview` gives the form as a person will read it, in one language.
 7. `change_setup` gives an open blank its value, changes a value, adds a language or sets one of four choices. It takes the mark the last result gave. `get_setup` gives the setup's state again; with no setup named, it lists the person's setups that an assistant may work on.
+   Where the person has not said what they want for the four choices, `change_setup` can ask them in a form the client shows in the conversation, naming the choices to ask with the setup and its mark. A choice the person changes there is saved as given in that form. A choice left as it stood is not saved: where its step still has no answer, ask them in words. Where the result says no form was shown, ask them in words. Where the person closed the form, nothing is answered for them.
 8. Give the person the review page's address from the result.
 9. When the person wants the form published and the result lists nothing that blocks it, `request_publication` with the setup opens the review page and waits for the person's own press on Publish there. Make the same call again to read where it stands: waiting, published with the flow and its permanent link, kept as a draft, or not now.
 
@@ -48,7 +49,7 @@ The person asks for a consent form to be prepared from a template, for a value i
 - For a translation: that the server checked its links, lists, emphasis, numbers and lengths against the original, and did not check that it means what the original means.
 - Each value given, and each blank still open.
 - What only they can give, as the result lists it, with its page. The address that withdrawal notices go to is one.
-- The four choices as they stand, where the person did not choose: how long a consent stands, how long its record is kept, whether the organisation learns who declined, and whether a person may ask not to be asked again.
+- The four choices as they stand, where the person did not choose: how long a consent stands, how long its record is kept, whether the organisation learns who declined, and whether a person may ask not to be asked again. The last two answer the decline step here; the reasons a person may give are optional, and added in the workspace.
 - Where a value in another language was translated in the conversation: say so, so that someone checks it.
 - A sentence that reads badly with its value. The template's words are not changed from here; the person changes them in the workspace.
 - A language the result lists as out of date. Its person looks at that translation in the workspace before the form is published. A title is given in the form's first language, so every other language is out of date in its title.
