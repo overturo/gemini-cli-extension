@@ -1,6 +1,6 @@
 # Overturo plugin
 
-Overturo is the trust conductor: it records the decisions between people, organisations and their data, and gives each one a signed record. This plugin connects your assistant to your Overturo account through your own secure sign-in, and teaches it twelve tasks:
+Overturo is the trust conductor: it records the decisions between people, organisations and their data, and gives each one a signed record. This plugin connects your assistant to your Overturo account through your own secure sign-in, and teaches it thirteen tasks:
 
 - **Check consent before outreach** — "can I email these people?", answered per recipient with the record behind each answer.
 - **Request an approval before an irreversible action** — the approval, the wait for the decision, and the record it leaves.
@@ -10,7 +10,8 @@ Overturo is the trust conductor: it records the decisions between people, organi
 - **Integrate Overturo** — the applications you administer, their flows and what each flow discloses.
 - **See where an account stands** — what is set up in your account, what is still missing for what you want to do, where each thing is done and who does it.
 - **See how a flow is doing** — how many agreed, declined or withdrew on a consent flow over a period, why, and the consent records behind a number.
-- **Prepare a consent form** — a consent form filled from one of Overturo's form templates with the facts you give, in the languages you name. Nothing is published: you read it and publish it in the workspace.
+- **Prepare a consent form** — a consent form filled from one of Overturo's form templates with the facts you give, in the languages you name. Nothing is published by the assistant: it opens the page where you read it, and you publish it there.
+- **Change a live setting** — retire a flow, reword a consent or keep what people give for longer, change a flow's look, make an application, or state your organisation's identity. Each change waits for your confirmation on a page that shows what it replaces and what it reaches.
 - **Answer a data rights request** — the requests your organisation received, the records behind each one by name, and the answer, which waits for your decision.
 - **Check a privacy policy against the live flows** — each difference stated as a fact, citing the flow and the version it comes from.
 - **Fill an impact assessment from a flow** — what the flow collects, on what basis, for how long and under whose rules, each fact cited.
@@ -36,13 +37,13 @@ agy plugin install https://github.com/overturo/plugins
 
 ## What this plugin does
 
-It contains twelve skills and one reference to a remote server, the Overturo connector. It runs nothing on your machine, fetches nothing, and sends nothing anywhere but the gateway of one host. In Claude, the plugin `overturo` points at overturo.com; `overturo-uk`, `overturo-eu` and `overturo-ch`, folders of https://github.com/overturo/plugins with the same skills, point at overturo.co.uk, overturo.eu and overturo.ch. The Gemini CLI extension and the Antigravity plugin, built from the same files, point at overturo.com, and GEMINI.md says how to point the extension at yours.
+It contains thirteen skills and one reference to a remote server, the Overturo connector. It runs nothing on your machine, fetches nothing, and sends nothing anywhere but the gateway of one host. In Claude, the plugin `overturo` points at overturo.com; `overturo-uk`, `overturo-eu` and `overturo-ch`, folders of https://github.com/overturo/plugins with the same skills, point at overturo.co.uk, overturo.eu and overturo.ch. The Gemini CLI extension and the Antigravity plugin, built from the same files, point at overturo.com, and GEMINI.md says how to point the extension at yours.
 
 ## Sign-in and permissions
 
 The connector asks you to sign in to Overturo the first time a tool needs your data, and names the permission it needs. A few tools work before sign-in: describe the connector, read a public application's flows, verify a signed record. The assistant never grants an approval, never bypasses a decision, and never reports a withdrawal before the record says so.
 
-Reads do not wait for a decision: within your permissions, a tool that reads records answers at once, so any skill you install beside the connector can bring those records into a conversation. By default, withdrawing a consent, objecting, revoking a grant or a delegation, and answering, filing or cancelling a data rights request wait for your decision; your account's settings say which changes need a confirmation or an approver.
+Reads do not wait for a decision: within your permissions, a tool that reads records answers at once, so any skill you install beside the connector can bring those records into a conversation. By default, withdrawing a consent, objecting, revoking a grant or a delegation, and answering, filing or cancelling a data rights request wait for your decision; your account's settings say which changes need a confirmation or an approver. A change to a live setting always waits for your confirmation.
 
 ## Links
 
@@ -57,6 +58,6 @@ Apache-2.0 — see [LICENSE](./LICENSE).
 ---
 
 > **Release snapshot.** This repository is published from Overturo's main
-> development repository at version 1.7.0. Issues and pull requests
+> development repository at version 1.8.0. Issues and pull requests
 > are welcome here; accepted changes are ported upstream and appear in the
 > next snapshot. Security reports: see [SECURITY.md](./SECURITY.md).

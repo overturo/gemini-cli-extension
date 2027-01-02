@@ -21,6 +21,7 @@ The person asks for a consent form to be prepared from a template, for a value i
 6. `get_preview` gives the form as a person will read it, in one language.
 7. `change_setup` gives an open blank its value, changes a value, adds a language or sets one of four choices. It takes the mark the last result gave. `get_setup` gives the setup's state again; with no setup named, it lists the person's setups that an assistant may work on.
 8. Give the person the review page's address from the result.
+9. When the person wants the form published and the result lists nothing that blocks it, `request_publication` with the setup opens the review page and waits for the person's own press on Publish there. Make the same call again to read where it stands: waiting, published with the flow and its permanent link, kept as a draft, or not now.
 
 ### A correction or a copy of one of the organisation's own forms
 
@@ -58,7 +59,7 @@ The person asks for a consent form to be prepared from a template, for a value i
 ## Never
 
 - Never give a value the person did not give.
-- Never say a form is published, live or verified: nothing here publishes one.
+- Never say a form is published, live or verified before `request_publication` says the person published it: nothing here publishes one.
 - Never reword the template's text, a consent or a reason: only a blank's value is given.
 - Never put a link, a list or emphasis into a value, nor half of one into each of two values: a value is plain text.
 - Never ask the person for the address that notices go to in order to enter it: they give it in the workspace.
